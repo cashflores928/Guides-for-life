@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Share the lessons and practical advice that make life a little better.">
+    <title>Guides for Life</title>
+    <link rel="stylesheet" href="./styles.css">
+    <script type="module" src="./src/app.js"></script>
+  </head>
+  <body>
+    <header class="hero">
+      <div class="wrap">
+        <p class="eyebrow">A little wisdom goes a long way</p>
+        <h1>Guides for life.</h1>
+        <p class="intro">Share what you’ve learned. Discover a new way to see things.</p>
+      </div>
+    </header>
+
+    <main class="wrap layout">
+      <section class="panel" aria-labelledby="share-heading">
+        <p class="eyebrow">Pass it on</p>
+        <h2 id="share-heading">Share a guide</h2>
+        <p>Have an idea or lesson that could help someone? Put it into words.</p>
+        <form id="guide-form">
+          <label for="author">Your name</label>
+          <input id="author" name="author" maxlength="60" required>
+          <label for="title">Guide title</label>
+          <input id="title" name="title" maxlength="120" required>
+          <label for="body">Your guide</label>
+          <textarea id="body" name="body" maxlength="5000" rows="8" required></textarea>
+          <button id="submit" type="submit" disabled>Post guide</button>
+          <p id="form-status" class="status" role="status" aria-live="polite">Connecting to the cloud…</p>
+        </form>
+      </section>
+
+      <section aria-labelledby="guides-heading">
+        <p class="eyebrow">From the community</p>
+        <h2 id="guides-heading">Latest guides</h2>
+        <p id="feed-status" class="status" role="status" aria-live="polite">Loading guides…</p>
+        <div id="guides" class="guides"></div>
+      </section>
+    </main>
+  </body>
+</html>
