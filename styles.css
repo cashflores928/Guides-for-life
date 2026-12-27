@@ -1,0 +1,35 @@
+:root {
+  color-scheme: light;
+  font-family: system-ui, sans-serif;
+  color: #233a31;
+  background: #f7f6ef;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; }
+.wrap { width: min(1100px, calc(100% - 2rem)); margin: 0 auto; }
+.hero { background: #dcebe1; padding: 4rem 0; }
+h1, h2, h3 { font-family: Georgia, serif; line-height: 1.15; }
+h1 { font-size: clamp(2.8rem, 7vw, 5rem); margin: .5rem 0; }
+h2 { font-size: 2rem; margin: .5rem 0; }
+h3 { font-size: 1.4rem; margin: 0 0 .5rem; overflow-wrap: anywhere; }
+p { line-height: 1.6; }
+.intro { font-size: 1.2rem; max-width: 35rem; }
+.eyebrow { color: #486f5b; font-size: .75rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+.layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: 3rem; padding: 3rem 0; align-items: start; }
+.panel, .guide { background: #fff; border: 1px solid #dfe7df; border-radius: 12px; padding: 1.5rem; }
+form { display: grid; gap: .6rem; margin-top: 1.5rem; }
+label { font-weight: 700; }
+input, textarea, button { font: inherit; }
+input, textarea { width: 100%; border: 1px solid #aebfb2; border-radius: 6px; padding: .7rem; }
+textarea { resize: vertical; }
+button { background: #285d43; color: white; border: 0; border-radius: 6px; padding: .8rem 1rem; font-weight: 700; cursor: pointer; margin-top: .5rem; }
+button:disabled { opacity: .6; cursor: not-allowed; }
+.status { color: #486052; margin: .5rem 0; }
+.guides { display: grid; gap: 1rem; margin-top: 1rem; }
+.guide-meta { color: #536d5c; font-size: .9rem; margin: 0 0 1rem; }
+.guide-body { white-space: pre-wrap; overflow-wrap: anywhere; margin: 0; }
+@media (max-width: 700px) {
+  .hero { padding: 2.5rem 0; }
+  .layout { grid-template-columns: 1fr; gap: 2rem; }
+}

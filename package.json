@@ -1,0 +1,10 @@
+{
+  "name": "guides-for-life",
+  "version": "1.0.0",
+  "description": "Guides that other people made that may can change the way you see things",
+  "scripts": {
+    "test": "node --test"
+  },
+  "type": "module",
+  "private": true
+}
